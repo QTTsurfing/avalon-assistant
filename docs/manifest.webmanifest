@@ -1,0 +1,15 @@
+{
+  "name": "阿瓦隆助手 · 圆桌记事与阵营推理",
+  "short_name": "阿瓦隆助手",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#081322",
+  "theme_color": "#091628",
+  "lang": "zh-CN",
+  "icons": [
+    { "src": "./assets/icon-192.png", "type": "image/png", "sizes": "192x192" },
+    { "src": "./assets/icon-512.png", "type": "image/png", "sizes": "512x512", "purpose": "any maskable" }
+  ]
+}
