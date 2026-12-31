@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#091628">
+  <meta name="description" content="阿瓦隆线下圆桌助手，点选出征队员，记录组队投票与任务结果，用公开信息和个人笔记梳理阵营。支持 5–10 人与离线使用。">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="阿瓦隆助手">
+  <title>阿瓦隆助手 · 圆桌记事与阵营推理</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/crest.svg">
+  <link rel="apple-touch-icon" href="./assets/icon-192.png">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="preload" href="./assets/knights.webp" as="image">
+  <link rel="preload" href="./assets/lake.webp" as="image">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <header class="mast">
+    <div class="bar wrap">
+      <div class="brand">
+        <img src="./assets/crest.svg" width="44" height="50" alt="">
+        <div><h1>阿瓦隆助手</h1><div aria-hidden="true" class="english">A V A L O N</div></div>
+      </div>
+      <button id="size" class="size" data-action="size"></button>
+      <nav aria-label="对局工具">
+        <button data-action="undo" id="undo" aria-label="撤销上一条记录" title="撤销上一条记录"><i data-icon="undo"></i><span>撤销</span></button>
+        <button data-action="rules" aria-label="规则速查" title="规则速查"><i data-icon="book"></i><span>规则速查</span></button>
+        <button data-action="new" class="outline" aria-label="新对局"><i data-icon="plus"></i>新对局</button>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap layout">
+    <section id="progress" class="panel progress" aria-label="任务进度"></section>
+    <section class="stage" aria-label="圆桌座位">
+      <div class="board" id="board">
+        <div id="engraving" aria-hidden="true"></div>
+        <div id="center" class="center" aria-live="polite"></div>
+        <div id="players"></div>
+      </div>
+      <div class="tools">
+        <button data-action="leader" id="leader"></button>
+        <span class="line"></span>
+        <div class="timer">
+          <button id="time" data-action="time" aria-label="设置发言时间" title="设置发言时间"><i data-icon="timer"></i><b>03:00</b></button>
+          <button data-action="toggle-timer" id="toggleTimer" aria-label="开始计时"></button>
+          <button data-action="reset-timer" aria-label="重置计时" title="重置计时"><i data-icon="reset"></i></button>
+        </div>
+        <span class="line"></span>
+        <button data-action="names" aria-label="编辑座位昵称"><i data-icon="edit"></i>座位</button>
+      </div>
+    </section>
+    <section class="panel proposal" id="proposal" aria-label="出征队伍"></section>
+    <section class="panel notebook" aria-label="对局工具">
+      <div id="tabs" class="tabs"></div>
+      <div id="page"></div>
+    </section>
+  </main>
+  <noscript>请启用 JavaScript 以使用圆桌和记录工具。</noscript>
+  <div id="storageError" role="status" hidden></div>
+  <dialog aria-labelledby="dialogTitle" id="sheet">
+    <div class="sheet-head">
+      <h2 id="dialogTitle"></h2>
+      <button data-action="close" aria-label="关闭"><i data-icon="x"></i></button>
+    </div>
+    <div id="sheetBody"></div>
+    <div role="alert" id="error" hidden></div>
+  </dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
