@@ -6,6 +6,11 @@
 
 ![阿瓦隆助手的桌面圆桌和任务面板](preview.webp)
 
+<p align="center">
+  <a href="https://qttsurfing.github.io/avalon-assistant/"><img src="qr.png" width="164" height="164" alt="扫码打开阿瓦隆助手"></a><br>
+  手机扫码打开
+</p>
+
 ## 现场操作
 
 1. 点顶部「7 人局」设置人数和队长，也可以用圆桌下方的「座位」填写昵称。头像只标记座位，和身份无关。
